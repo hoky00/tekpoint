@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hoky00.github.io/tekpoint/sitemap.xml
